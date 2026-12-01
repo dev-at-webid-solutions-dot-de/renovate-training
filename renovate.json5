@@ -14,7 +14,13 @@
   prConcurrentLimit: 0,
 
   osvVulnerabilityAlerts: true,
-  // use default vulnerabilityAlerts config, which already filters on "commitMessageSuffix": "[SECURITY]",
+  vulnerabilityAlerts: {
+    enabled: true,
+    labels: ['security'],
+    automerge: true,
+    automergeType: 'pr', // Use 'branch' to push directly without opening a PR if tests pass
+    schedule: ['at any time'],
+  },
 
   packageRules: [
     {
