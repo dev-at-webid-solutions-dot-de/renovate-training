@@ -1,5 +1,7 @@
 # Renovate-Training: Docker, Maven und Android
 
+Dieser Test ist von Andre, Simon, Parham, Hubert und Florian.
+
 In diesem Training richtest du [Renovate](https://docs.renovatebot.com/) für ein absichtlich veraltetes Repository ein.
 Renovate läuft selbst gehostet über GitHub Actions. Es startet bei jedem Push auf `main`, auch in deinem Fork.
 
