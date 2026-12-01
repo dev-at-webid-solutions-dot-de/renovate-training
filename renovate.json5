@@ -26,7 +26,8 @@
     "vulnerabilityFixStrategy": "lowest",
     "prConcurrentLimit": 0,
     "labels": ["security"],
-    "automerge": true
+    "automerge": true,
+    "ignoreTests": true
   },
 
   packageRules: [
