@@ -13,6 +13,9 @@
   prHourlyLimit: 0,
   prConcurrentLimit: 0,
 
+  osvVulnerabilityAlerts: true,
+  // use default vulnerabilityAlerts config, which already filters on "commitMessageSuffix": "[SECURITY]",
+
   packageRules: [
     {
       // Maven-Updates kennzeichnen
