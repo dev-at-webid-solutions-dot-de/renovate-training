@@ -15,11 +15,18 @@
 
   osvVulnerabilityAlerts: true,
   vulnerabilityAlerts: {
-    enabled: true,
-    labels: ['security'],
-    automerge: true,
-    automergeType: 'pr', // Use 'branch' to push directly without opening a PR if tests pass
-    schedule: ['at any time'],
+    "groupName": null,
+    "schedule": [],
+    "dependencyDashboardApproval": false,
+    "minimumReleaseAge": null,
+    "rangeStrategy": "update-lockfile",
+    "commitMessageSuffix": "[SECURITY]",
+    "branchTopic": "{{{datasource}}}-{{{depNameSanitized}}}-vulnerability",
+    "prCreation": "immediate",
+    "vulnerabilityFixStrategy": "lowest",
+    "prConcurrentLimit": 0,
+    "labels": ["security"],
+    "automerge": true
   },
 
   packageRules: [
